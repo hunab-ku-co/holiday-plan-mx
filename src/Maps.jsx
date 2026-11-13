@@ -386,6 +386,11 @@ export function mapsFromDays(days) {
     pushPin('mauro', 'eat', PINS.mauro, 'Bar Mauro', '')
   }
 
+  const azulCondesaDays = restDays('azul-condesa')
+  if (PINS.azulCondesa) {
+    pushPin('azul-condesa', 'eat', PINS.azulCondesa, 'Azul Condesa', chipOf(list, azulCondesaDays))
+  }
+
   return pins
 }
 

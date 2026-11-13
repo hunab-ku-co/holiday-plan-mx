@@ -233,6 +233,20 @@ export const BOARD_CARDS = [
     kind: 'visit',
     defaultColumn: 'maybe',
   },
+
+  // Confirmed booking — already in Booked. Not in decisions.js (no open task).
+  {
+    id: 'azul-condesa',
+    title: 'Azul Condesa breakfast, Sat 26 Dec 09:00',
+    detail: 'Booked for S and V, table for 2. Av. Nuevo León 68, Hipódromo Condesa. Reconfirm on 26 Dec or the reservation auto-cancels. Changes: +52 55 5286 6380 or pedidosazul.rest@gmail.com.',
+    city: 'CDMX',
+    kind: 'eat',
+    defaultColumn: 'booked',
+    url: 'https://www.google.com/maps/search/?api=1&query=Av+Nuevo+Le%C3%B3n+68,+Hip%C3%B3dromo+Condesa,+Ciudad+de+M%C3%A9xico',
+    urlLabel: 'Map',
+    phone: '+52 55 5286 6380',
+    email: 'pedidosazul.rest@gmail.com',
+  },
 ]
 
 const BY_ID = Object.fromEntries(BOARD_CARDS.map((c) => [c.id, c]))

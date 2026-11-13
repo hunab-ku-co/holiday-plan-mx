@@ -193,7 +193,7 @@ function anthroDay(date) {
     theme: 'cdmx-museums',
     summary: baseline
       ? 'Wednesday 6 Jan is a normal INAH day (Día de Reyes is not a federal rest day). Anthropology 09:00–18:00, Sun Stone in Sala Mexica. Templo / Centro no longer has its own date — steal an hour only if energy is high. Do not stack Castillo + Templo. Castillo is at least 1.5 h inside up a paved ramp with no elevator.'
-      : 'Saturday 26 Dec 2026 is a regular open day (Tue–Sun). Official hours Tue–Sun 09:00–18:00 from mna.inah.gob.mx (fetched 4 Sep 2026). Sun Stone in Sala Mexica. Castillo is at least 1.5 h inside up a paved ramp with no elevator — highlights only, do not stack the full castle on the same ticketed day. 2026–27 Christmas circular not yet published — reconfirm closer in.',
+      : 'Breakfast first at Azul Condesa, 09:00 — booked for S and V, table for 2 (reconfirm the same day or the reservation auto-cancels). Then the museum. Saturday 26 Dec 2026 is a regular open day (Tue–Sun). Official hours Tue–Sun 09:00–18:00 from mna.inah.gob.mx (fetched 4 Sep 2026). Sun Stone in Sala Mexica. Castillo is at least 1.5 h inside up a paved ramp with no elevator — highlights only, do not stack the full castle on the same ticketed day. 2026–27 Christmas circular not yet published — reconfirm closer in.',
     items: baseline
       ? [
           { kind: 'see', title: 'Museo Nacional de Antropología', detail: 'Tue–Sun 09:00–18:00, closed Mon. MXN 210 · €11 general. Tickets: ventadeboletosenlinea.inah.gob.mx. 6 Jan 2027 is Wednesday. 2024–25 the museum stayed open 24, 25, 31 Dec and 1 Jan — still reconfirm 2026–27 circulars.' },
@@ -201,6 +201,7 @@ function anthroDay(date) {
           { kind: 'eat', title: 'Tacos Roma–Condesa in the evening', detail: 'Orinoco or El Califa. Skip tacos on 25 Dec and on Frida day.' },
         ]
       : [
+          { kind: 'eat', title: 'Breakfast at Azul Condesa 09:00 — booked', detail: 'Table for 2, S and V. Av. Nuevo León 68, Hipódromo Condesa. Reconfirm on 26 Dec or the reservation auto-cancels. Changes: +52 55 5286 6380 or pedidosazul.rest@gmail.com.', phone: '+52 55 5286 6380', email: 'pedidosazul.rest@gmail.com', url: 'https://www.google.com/maps/search/?api=1&query=Av+Nuevo+Le%C3%B3n+68,+Hip%C3%B3dromo+Condesa,+Ciudad+de+M%C3%A9xico', urlLabel: 'Map' },
           { kind: 'see', title: 'Museo Nacional de Antropología', detail: 'Official hours Tue–Sun 09:00–18:00, closed Mon — mna.inah.gob.mx (fetched 4 Sep 2026). MXN 210 · €11 general. 26 Dec 2026 is Saturday, so a regular open day. Tickets: ventadeboletosenlinea.inah.gob.mx. 2026–27 Christmas circular not yet published — reconfirm closer in. 2024–25 the museum stayed open 24, 25, 31 Dec and 1 Jan.' },
           { kind: 'see', title: 'Castillo de Chapultepec — highlights only', detail: 'Tue–Sun 09:00–17:00. MXN 210 · €11. If energy is low at altitude, skip the castle and keep Anthropology.' },
           { kind: 'eat', title: 'Tacos Roma–Condesa in the evening', detail: 'Orinoco or El Califa. Skip tacos on 25 Dec and on Frida day.' },
@@ -215,8 +216,9 @@ function anthroDay(date) {
           { label: 'MNA official hours (mna.inah.gob.mx)', state: 'Tue–Sun 09:00–18:00, closed Mon — fetched 4 Sep 2026. https://mna.inah.gob.mx/' },
           { label: 'INAH online tickets', state: 'https://ventadeboletosenlinea.inah.gob.mx/' },
           { label: 'INAH 2026–27 Christmas circular', state: 'Not yet published — reconfirm closer in. 26 Dec 2026 is Saturday (regular open day).' },
+          { label: 'Azul Condesa breakfast 26 Dec 09:00', state: 'Booked for S and V, table for 2. Reconfirm the same day or it auto-cancels. +52 55 5286 6380 · pedidosazul.rest@gmail.com.' },
         ],
-    restaurant: 'orinoco',
+    restaurant: 'azul-condesa',
     tour: 'anthropology',
     hotel: date.startsWith('2026-12') ? '' : 'las-alcobas',
   })

@@ -208,6 +208,14 @@ export const PINS = {
     lon: -99.159323,
     name: 'Bar Mauro',
   },
+  // Nominatim, 13 Nov 2026.
+  // q=Avenida Nuevo León 68, Hipódromo, Ciudad de México
+  // → building, 68 Avenida Nuevo León, Hipódromo, Condesa, 06100.
+  azulCondesa: {
+    lat: 19.4128303,
+    lon: -99.1714835,
+    name: 'Azul Condesa',
+  },
 }
 
 /** west, south, east, north in WGS84. */

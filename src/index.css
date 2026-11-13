@@ -446,6 +446,13 @@ h2 {
 .items li[data-kind="see"] { border-left-color: var(--agave); }
 .items li[data-kind="fly"], .items li[data-kind="move"] { border-left-color: var(--night); }
 .items li[data-kind="stay"] { border-left-color: var(--gold); }
+.item-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  margin-top: 2px;
+}
+.item-links a { color: var(--terracotta-deep); font-size: 0.86rem; }
 
 .research { display: grid; gap: 8px; margin-top: 12px; }
 .clip {
@@ -1356,6 +1363,13 @@ h2 {
   color: var(--terracotta-deep);
   cursor: pointer;
 }
+.board-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin: 4px 0 6px;
+}
+.board-links .board-link { margin: 0; }
 .board-move {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;

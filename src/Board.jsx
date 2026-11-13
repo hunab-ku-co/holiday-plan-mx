@@ -246,10 +246,24 @@ function BoardCard({ card, column, open, dragging, onPointerDown, onToggle, onCo
         </span>
         {open && <span className="board-detail">{card.detail}</span>}
       </button>
-      {open && card.url && (
-        <a className="board-link" href={card.url} target="_blank" rel="noreferrer">
-          Official page
-        </a>
+      {open && (card.url || card.phone || card.email) && (
+        <p className="board-links">
+          {card.url && (
+            <a className="board-link" href={card.url} target="_blank" rel="noreferrer">
+              {card.urlLabel || 'Official page'}
+            </a>
+          )}
+          {card.phone && (
+            <a className="board-link" href={`tel:${String(card.phone).replace(/[^\d+]/g, '')}`}>
+              {card.phone}
+            </a>
+          )}
+          {card.email && (
+            <a className="board-link" href={`mailto:${card.email}`}>
+              {card.email}
+            </a>
+          )}
+        </p>
       )}
       <div className="board-move" role="group" aria-label={`Move “${card.title}”`}>
         {COLUMNS.map((id) => (

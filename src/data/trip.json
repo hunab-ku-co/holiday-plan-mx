@@ -257,6 +257,15 @@
       "note": "Tacos Roma–Condesa. Same window as Orinoco."
     },
     {
+      "id": "azul-condesa",
+      "city": "CDMX",
+      "name": "Azul Condesa",
+      "note": "Breakfast booked for S and V, Sat 26 Dec 2026 at 09:00, table for 2. Av. Nuevo León 68, Hipódromo Condesa. Must reconfirm the same day (26 Dec) or the reservation auto-cancels. Changes: +52 55 5286 6380 or pedidosazul.rest@gmail.com.",
+      "url": "https://www.google.com/maps/search/?api=1&query=Av+Nuevo+Le%C3%B3n+68,+Hip%C3%B3dromo+Condesa,+Ciudad+de+M%C3%A9xico",
+      "phone": "+52 55 5286 6380",
+      "email": "pedidosazul.rest@gmail.com"
+    },
+    {
       "id": "jarocho",
       "city": "CDMX",
       "name": "Café El Jarocho",

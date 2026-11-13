@@ -448,6 +448,21 @@ export default function App() {
                               <li key={idx} data-kind={it.kind}>
                                 <em>{it.title}</em>
                                 <span>{it.detail}</span>
+                                {(it.url || it.phone || it.email) && (
+                                  <span className="item-links">
+                                    {it.url && (
+                                      <a href={it.url} target="_blank" rel="noreferrer">
+                                        {it.urlLabel || 'Map'}
+                                      </a>
+                                    )}
+                                    {it.phone && (
+                                      <a href={`tel:${String(it.phone).replace(/[^\d+]/g, '')}`}>{it.phone}</a>
+                                    )}
+                                    {it.email && (
+                                      <a href={`mailto:${it.email}`}>{it.email}</a>
+                                    )}
+                                  </span>
+                                )}
                               </li>
                             ))}
                           </ul>
@@ -726,6 +741,7 @@ function StatusPill({ status }) {
 
 function PickHint({ item }) {
   if (!item) return null
+  const tel = item.phone ? `tel:${String(item.phone).replace(/[^\d+]/g, '')}` : null
   return (
     <p className="pick-hint">
       {item.note}
@@ -733,8 +749,20 @@ function PickHint({ item }) {
         <>
           {' '}
           <a href={item.url} target="_blank" rel="noreferrer">
-            Link
+            {item.urlLabel || 'Link'}
           </a>
+        </>
+      )}
+      {item.phone && tel && (
+        <>
+          {' '}
+          <a href={tel}>{item.phone}</a>
+        </>
+      )}
+      {item.email && (
+        <>
+          {' '}
+          <a href={`mailto:${item.email}`}>{item.email}</a>
         </>
       )}
     </p>
