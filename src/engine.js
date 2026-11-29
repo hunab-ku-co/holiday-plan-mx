@@ -286,13 +286,14 @@ function fridaDay(date) {
     altitude: 2240,
     theme: 'frida',
     summary:
-      'Timed tickets only — boletos.museofridakahlo.org.mx — no door sales. Closed 25 Dec and 1 Jan 2027. 7 Jan 2027 is Thursday 10:00–18:00. The ticket includes courtesy Anahuacalli, 15–20 min by car, not walkable. Evening geography then points to Sud 777 or back to Polanco for Quintonil.',
+      'Casa Azul tickets booked for S and V, Thursday 7 Jan 2027 at 11:00. 7 Jan is Thursday 10:00–18:00. The same ticket includes courtesy Anahuacalli, 15–20 min by car, not walkable. After the morning visit, Coyoacán and Anahuacalli still fit the day. Evening geography then points to Sud 777 or back to Polanco for Quintonil.',
     items: [
-      { kind: 'see', title: 'Casa Azul', detail: 'Mon closed. Tue 10–18, Wed 11–18, Thu–Sun 10–18. General MXN 320 · €16 / national 160. Reduced hours 24 and 31 Dec 10:00–14:00 (English visit page; Spanish homepage says 11:00–14:00 — recheck).' },
-      { kind: 'see', title: 'Anahuacalli', detail: 'Tue–Sun 11:00–17:30. MXN 130 · €7 if bought separately. Calle Museo 150, San Pablo Tepetlapa.' },
+      { kind: 'see', title: 'Casa Azul 11:00 — booked', detail: 'Booked for S and V, timed entry 11:00. Mon closed. Tue 10–18, Wed 11–18, Thu–Sun 10–18. General MXN 320 · €16 / national 160. Reduced hours 24 and 31 Dec 10:00–14:00 (English visit page; Spanish homepage says 11:00–14:00 — recheck).', url: 'https://boletos.museofridakahlo.org.mx/', urlLabel: 'Tickets site' },
+      { kind: 'see', title: 'Anahuacalli', detail: 'Tue–Sun 11:00–17:30. MXN 130 · €7 if bought separately. Calle Museo 150, San Pablo Tepetlapa. Same ticket as Casa Azul — fits after the 11:00 visit.' },
       { kind: 'eat', title: 'Coyoacán by day, special by night', detail: 'Los Danzantes or Corazón de Maguey for lunch. Quintonil (Thu is a service day) or Sud 777 after Anahuacalli. Skip Roma tacos tonight.' },
     ],
     research: [
+      { label: 'Casa Azul 7 Jan 11:00', state: 'Booked for S and V. Timed entry 11:00.' },
       { label: 'Casa Azul 24/31 Dec 10:00 vs 11:00', state: 'English and Spanish pages disagree. Recheck before a reduced-day visit.' },
       { label: 'Anahuacalli holiday hours', state: 'Not separately published.' },
       { label: 'Quintonil / Pujol Jan 2027 inventory', state: 'Pujol has had recent closure banners — reconfirm. Quintonil is the safer special.' },
@@ -300,7 +301,6 @@ function fridaDay(date) {
     restaurant: 'quintonil',
     tour: 'frida',
     hotel: 'las-alcobas',
-    flags: ['book-ahead'],
   })
 }
 
@@ -316,9 +316,9 @@ function coyoacanWalkDay(date) {
     summary:
       'Mild Coyoacán walk day — plazas, not a museum stack. Not used in baseline A Dec (dropped so Puebla can start 27). Not Frida: Casa Azul stays 7 Jan. Do not invent restaurant hours.',
     items: [
-      { kind: 'see', title: 'Coyoacán plazas, not museums', detail: 'Keep it a walk: Jardín Centenario, Plaza Hidalgo, coffee at El Jarocho. No Casa Azul today — timed tickets stay on 7 Jan.' },
+      { kind: 'see', title: 'Coyoacán plazas, not museums', detail: 'Keep it a walk: Jardín Centenario, Plaza Hidalgo, coffee at El Jarocho. No Casa Azul today — tickets are booked for 7 Jan at 11:00.' },
       { kind: 'eat', title: 'Light Coyoacán food', detail: 'Walk-up coffee or a plaza bite if open. Holiday and Sunday lists for 27 Dec 2026 are not published — confirm that week. Do not treat regular weekly hours as confirmation.' },
-      { kind: 'note', title: 'Frida is not today', detail: 'Casa Azul timed tickets stay on 7 Jan. Do not stack Coyoacán museums onto this walk day.' },
+      { kind: 'note', title: 'Frida is not today', detail: 'Casa Azul tickets are booked for 7 Jan at 11:00. Do not stack Coyoacán museums onto this walk day.' },
     ],
     research: [{ label: '27 Dec 2026 Coyoacán restaurant hours', state: 'Not published. Confirm that week.' }],
     restaurant: 'jarocho',
@@ -339,7 +339,7 @@ function extraCdmxDay(date) {
     items: [
       { kind: 'see', title: 'Roma Norte and Condesa on foot', detail: 'Colima cluster, Álvaro Obregón, Parque México if energy. This is not a museum day and not a travel day.' },
       { kind: 'eat', title: 'Neighbourhood food', detail: 'Tacos in Roma–Condesa fit a normal evening (not Christmas, not Frida). Hours are not published — confirm that week. Do not treat regular weekly hours as confirmation.' },
-      { kind: 'note', title: 'Frida is not today', detail: 'Casa Azul timed tickets stay on 7 Jan. Do not stack Coyoacán museums onto this extra CDMX day.' },
+      { kind: 'note', title: 'Frida is not today', detail: 'Casa Azul tickets are booked for 7 Jan at 11:00. Do not stack Coyoacán museums onto this extra CDMX day.' },
     ],
     research: [{ label: 'Restaurant hours for this date', state: 'Not published. Confirm that week.' }],
     restaurant: 'orinoco',
@@ -824,6 +824,8 @@ export function warningsFor(days, scenario) {
       out.push({ level: 'alert', text: `Casa Azul is closed on ${longDate(frida.date)}. Move Frida. No door sales on any day — book boletos.museofridakahlo.org.mx.` })
     } else if (dow(frida.date) === 'Mon') {
       out.push({ level: 'alert', text: 'Casa Azul is closed Mondays. Move Frida off this date.' })
+    } else if (frida.date === '2027-01-07') {
+      out.push({ level: 'info', text: `Frida sits on ${longDate(frida.date)}. Tickets booked for S and V at 11:00. The same ticket includes Anahuacalli (15–20 min drive).` })
     } else {
       out.push({ level: 'info', text: `Frida sits on ${longDate(frida.date)}. Timed tickets only; the same ticket includes Anahuacalli (15–20 min drive).` })
     }

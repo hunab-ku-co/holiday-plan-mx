@@ -224,13 +224,14 @@ export function mapsFromDays(days) {
 
   if (frida && !CASA_CLOSED.has(frida.date)) {
     const n = numOf(list, frida)
+    const label = frida.date === '2027-01-07' ? 'Frida 11:00' : 'Frida'
     pins.push({
       id: 'casa-azul',
       layer: 'visit',
       lat: PINS.casaAzul.lat,
       lon: PINS.casaAzul.lon,
       place: 'Casa Azul',
-      chip: n ? `Day ${n} · Frida` : 'Frida',
+      chip: n ? `Day ${n} · ${label}` : label,
       holidays: [],
     })
   }

@@ -80,7 +80,7 @@ export const BOARD_CARDS = [
   {
     id: 'casa-azul',
     title: 'Casa Azul timed ticket (no door sales) + Anahuacalli the same ticket',
-    detail: 'Must-do in CDMX. Booking the timed tickets is the separate Frida card.',
+    detail: 'Must-do in CDMX. Tickets booked for S and V, Thu 7 Jan 11:00. Same ticket includes Anahuacalli. The booking is on the Frida card.',
     city: 'CDMX',
     kind: 'visit',
     defaultColumn: 'maybe',
@@ -96,7 +96,7 @@ export const BOARD_CARDS = [
   {
     id: 'coyoacan',
     title: 'Coyoacán — Frida 7 Jan (Dec plazas walk dropped)',
-    detail: 'Dec Coyoacán plazas walk was dropped so Puebla can start 27 Dec. Casa Azul timed tickets stay on 7 Jan — that is the Coyoacán museum day.',
+    detail: 'Dec Coyoacán plazas walk was dropped so Puebla can start 27 Dec. Casa Azul tickets are booked for 7 Jan at 11:00 — that is the Coyoacán museum day.',
     city: 'CDMX',
     kind: 'visit',
     defaultColumn: 'maybe',
@@ -227,11 +227,13 @@ export const BOARD_CARDS = [
   },
   {
     id: 'frida',
-    title: 'Casa Azul timed tickets',
-    detail: 'No door sales. Closed 25 Dec and 1 Jan.',
+    title: 'Casa Azul timed tickets, Thu 7 Jan 11:00',
+    detail: 'Booked for S and V. Timed entry at 11:00. The same ticket includes courtesy Anahuacalli (15–20 min drive, not walkable). Closed 25 Dec and 1 Jan.',
     city: 'CDMX',
     kind: 'visit',
-    defaultColumn: 'maybe',
+    defaultColumn: 'booked',
+    url: 'https://boletos.museofridakahlo.org.mx/',
+    urlLabel: 'Tickets site',
   },
 
   // Confirmed booking — already in Booked. Not in decisions.js (no open task).
@@ -299,6 +301,9 @@ export function hydrateBoard(raw, done) {
       if (done[id]) board[id] = 'booked'
     }
   }
+  // Frida tickets are now booked. Existing localStorage/share links still have
+  // the old default (Maybe); promote that leftover so the card lands in Booked.
+  if (board.frida === 'maybe') board.frida = 'booked'
   return board
 }
 

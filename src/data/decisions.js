@@ -44,17 +44,8 @@ export const DECISIONS = [
     urgency: 'soon',
     match: { date: '2027-01-02', city: 'OAX' },
   },
-  {
-    id: 'frida',
-    title: 'Casa Azul timed tickets',
-    detail: 'No door sales. Closed 25 Dec and 1 Jan.',
-    kind: 'see',
-    urgency: 'soon',
-    match: { theme: 'frida' },
-  },
 ]
 
-const CLOSED_FRIDA = new Set(['2026-12-25', '2027-01-01'])
 
 export function dayMatches(day, match) {
   if (!day || !match) return false
@@ -73,10 +64,6 @@ export function matchingDays(days, match) {
 }
 
 export function isDecisionVisible(dec, days) {
-  if (dec.id === 'frida') {
-    const hits = matchingDays(days, dec.match)
-    if (hits.some((d) => CLOSED_FRIDA.has(d.date))) return false
-  }
   return true
 }
 

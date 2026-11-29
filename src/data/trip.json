@@ -385,7 +385,7 @@
       "id": "frida",
       "city": "CDMX",
       "name": "Casa Azul timed ticket",
-      "note": "Tickets only at boletos.museofridakahlo.org.mx — no door sales. Closed 25 Dec and 1 Jan 2027. Reduced 24 and 31 Dec. Ticket includes courtesy Anahuacalli (15–20 min drive, not walkable).",
+      "note": "Booked for S and V, Thursday 7 Jan 2027 at 11:00. Tickets only at boletos.museofridakahlo.org.mx — no door sales. Closed 25 Dec and 1 Jan 2027. Reduced 24 and 31 Dec. Ticket includes courtesy Anahuacalli (15–20 min drive, not walkable).",
       "url": "https://boletos.museofridakahlo.org.mx/"
     },
     {
@@ -461,7 +461,7 @@
       "id": "frida",
       "label": "Frida + Coyoacán",
       "days": 1,
-      "hint": "Timed tickets. Closed 25 Dec and 1 Jan. Includes Anahuacalli. Dec plazas walk dropped; this is the Coyoacán museum day."
+      "hint": "Tickets booked for S and V, Thu 7 Jan 11:00 in baseline A. Closed 25 Dec and 1 Jan. Includes Anahuacalli. Dec plazas walk dropped; this is the Coyoacán museum day."
     }
   ],
   "scenarioA": {
