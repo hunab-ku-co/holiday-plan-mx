@@ -249,6 +249,16 @@ export const BOARD_CARDS = [
     phone: '+52 55 5286 6380',
     email: 'pedidosazul.rest@gmail.com',
   },
+  {
+    id: 'rosetta',
+    title: 'Rosetta dinner, Thu 7 Jan 19:00',
+    detail: 'Booked for S and V. Colima 166, Roma Norte.',
+    city: 'CDMX',
+    kind: 'eat',
+    defaultColumn: 'booked',
+    url: 'https://www.exploretock.com/rosetta',
+    urlLabel: 'Tock',
+  },
 ]
 
 const BY_ID = Object.fromEntries(BOARD_CARDS.map((c) => [c.id, c]))

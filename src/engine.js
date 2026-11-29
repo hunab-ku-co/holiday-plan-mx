@@ -264,7 +264,7 @@ function polancoReturn(date, fromOaxaca) {
       ? [
           { kind: 'move', title: 'OAX → CDMX', detail: 'ADO Oaxaca → ADO TAPO first-class, 6–7 h typical. Station is close to Centro (~10 min taxi / ~20 min walk). Then onward to Polanco. Day or overnight still open; Christmas fare not retrieved. Details on the CDMX–Oaxaca tab.' },
           { kind: 'see', title: 'Soumaya Plaza Carso only if early enough', detail: 'Every day 10:30–18:30, free. Wednesday 6 Jan is an ordinary opening. Skip if the bus runs late — this is a travel day.' },
-          { kind: 'eat', title: 'Polanco dinner', detail: 'Comedor Jacinta (Bib Gourmand) or Chapulín or Au Pied. Quintonil is a tasting (MXN 6090 · €309, Sun closed) — better as 7 Jan if they want a special.' },
+          { kind: 'eat', title: 'Polanco dinner', detail: 'Comedor Jacinta (Bib Gourmand) or Chapulín or Au Pied. Quintonil is a tasting (MXN 6090 · €309, Sun closed). 7 Jan dinner is Rosetta at 19:00.' },
         ]
       : [{ kind: 'stay', title: 'Polanco', detail: 'Campos Elíseos / Lincoln cluster.' }],
     research: [
@@ -286,19 +286,20 @@ function fridaDay(date) {
     altitude: 2240,
     theme: 'frida',
     summary:
-      'Casa Azul tickets booked for S and V, Thursday 7 Jan 2027 at 11:00. 7 Jan is Thursday 10:00–18:00. The same ticket includes courtesy Anahuacalli, 15–20 min by car, not walkable. After the morning visit, Coyoacán and Anahuacalli still fit the day. Evening geography then points to Sud 777 or back to Polanco for Quintonil.',
+      'Casa Azul tickets booked for S and V, Thursday 7 Jan 2027 at 11:00. 7 Jan is Thursday 10:00–18:00. The same ticket includes courtesy Anahuacalli, 15–20 min by car, not walkable. After the morning visit, Coyoacán and Anahuacalli still fit the day. Dinner is Rosetta at 19:00 — booked for S and V.',
     items: [
       { kind: 'see', title: 'Casa Azul 11:00 — booked', detail: 'Booked for S and V, timed entry 11:00. Mon closed. Tue 10–18, Wed 11–18, Thu–Sun 10–18. General MXN 320 · €16 / national 160. Reduced hours 24 and 31 Dec 10:00–14:00 (English visit page; Spanish homepage says 11:00–14:00 — recheck).', url: 'https://boletos.museofridakahlo.org.mx/', urlLabel: 'Tickets site' },
       { kind: 'see', title: 'Anahuacalli', detail: 'Tue–Sun 11:00–17:30. MXN 130 · €7 if bought separately. Calle Museo 150, San Pablo Tepetlapa. Same ticket as Casa Azul — fits after the 11:00 visit.' },
-      { kind: 'eat', title: 'Coyoacán by day, special by night', detail: 'Los Danzantes or Corazón de Maguey for lunch. Quintonil (Thu is a service day) or Sud 777 after Anahuacalli. Skip Roma tacos tonight.' },
+      { kind: 'eat', title: 'Coyoacán lunch', detail: 'Los Danzantes or Corazón de Maguey for lunch. Skip Roma tacos tonight — dinner is Rosetta.' },
+      { kind: 'eat', title: 'Rosetta 19:00 — booked', detail: 'Booked for S and V. Colima 166, Roma Norte.', url: 'https://www.exploretock.com/rosetta', urlLabel: 'Tock' },
     ],
     research: [
       { label: 'Casa Azul 7 Jan 11:00', state: 'Booked for S and V. Timed entry 11:00.' },
       { label: 'Casa Azul 24/31 Dec 10:00 vs 11:00', state: 'English and Spanish pages disagree. Recheck before a reduced-day visit.' },
       { label: 'Anahuacalli holiday hours', state: 'Not separately published.' },
-      { label: 'Quintonil / Pujol Jan 2027 inventory', state: 'Pujol has had recent closure banners — reconfirm. Quintonil is the safer special.' },
+      { label: 'Rosetta dinner 7 Jan 19:00', state: 'Booked for S and V. Colima 166, Roma Norte.' },
     ],
-    restaurant: 'quintonil',
+    restaurant: 'rosetta',
     tour: 'frida',
     hotel: 'las-alcobas',
   })

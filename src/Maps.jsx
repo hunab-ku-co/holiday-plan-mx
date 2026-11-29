@@ -343,8 +343,12 @@ export function mapsFromDays(days) {
     pushPin('hierve', 'visit', PINS.hierve, 'Hierve el Agua', chipOf(list, hierveDays))
   }
 
+  const rosettaDays = restDays('rosetta')
   if (PINS.rosetta) {
-    pushPin('rosetta', 'eat', PINS.rosetta, 'Rosetta', '')
+    const booked = rosettaDays.find((d) => d.date === '2027-01-07')
+    const n = booked ? numOf(list, booked) : null
+    const chip = booked ? (n ? `Day ${n} · 19:00` : '19:00') : chipOf(list, rosettaDays)
+    pushPin('rosetta', 'eat', PINS.rosetta, 'Rosetta', chip)
   }
 
   const danzantesCoyoDays = restDays('danzantes-coyo')

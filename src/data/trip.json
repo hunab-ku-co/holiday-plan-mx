@@ -266,6 +266,13 @@
       "email": "pedidosazul.rest@gmail.com"
     },
     {
+      "id": "rosetta",
+      "city": "CDMX",
+      "name": "Rosetta",
+      "note": "Dinner booked for S and V, Thursday 7 Jan 2027 at 19:00. Colima 166, Roma Norte.",
+      "url": "https://www.exploretock.com/rosetta"
+    },
+    {
       "id": "jarocho",
       "city": "CDMX",
       "name": "Café El Jarocho",
